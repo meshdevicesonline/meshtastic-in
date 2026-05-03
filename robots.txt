@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/img/internal/
+
+Sitemap: https://www.meshtastic.in/sitemap.xml

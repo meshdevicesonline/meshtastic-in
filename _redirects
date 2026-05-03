@@ -1,0 +1,17 @@
+# Cloudflare Pages redirects
+
+# Friendly short URLs
+/home              /                     301
+/shop              /products.html        301
+/store             /products.html        301
+/military          /defense.html         301
+/defence           /defense.html         301
+/armed-forces      /defense.html         301
+/use-cases         /applications.html    301
+/cases             /projects.html        301
+/case-studies      /projects.html        301
+
+# Legacy Wix paths (best-guess, adjust based on your old site)
+/shop-1            /products.html        301
+/contact-1         /contact.html         301
+/about-1           /about.html           301
