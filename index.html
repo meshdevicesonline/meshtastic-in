@@ -89,6 +89,8 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="products.html">Products</a></li>
+      <li><a href="trackers.html">Trackers</a></li>
+      <li><a href="atak.html">ATAK</a></li>
       <li><a href="defense.html">Defence</a></li>
       <li><a href="applications.html">Applications</a></li>
       <li><a href="projects.html">Projects</a></li>
@@ -99,12 +101,15 @@
 
 <main>
 
-<section class="hero">
+<section class="hero hero-photo">
+  <div class="hero-media" aria-hidden="true">
+    <img src="assets/img/armour-column-fog.jpg" alt="" fetchpriority="high" width="1500" height="843" />
+  </div>
   <div class="container hero-grid">
     <div class="reveal">
       <span class="eyebrow">Made in India · Open Source · Off-Grid</span>
       <h1>Communication that doesn't need <span class="gradient-text">towers, internet, or permission</span>.</h1>
-      <p class="lead">Meshtastic is a long-range, encrypted LoRa mesh that lets every radio relay for the next — no SIM card, no cloud, no single point of failure. We supply rugged, battle-ready and adventure-ready Meshtastic devices, helmet-mountable nodes, command displays and full deployment kits across India.</p>
+      <p class="lead">Meshtastic is a long-range, encrypted LoRa mesh that lets every radio relay for the next — no SIM card, no cloud, no single point of failure. We supply rugged, battle-ready and adventure-ready Meshtastic devices, plate-carrier nodes, command displays and full deployment kits across India.</p>
       <div class="hero-ctas">
         <a href="products.html" class="btn btn-primary">Explore Products
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
@@ -117,36 +122,18 @@
         <div class="stat"><strong>100+</strong><span>NODES PER MESH</span></div>
       </div>
     </div>
-    <div class="hero-visual reveal" aria-hidden="true">
-      <div class="orbit-ring"></div>
-      <div class="orbit-ring r2"></div>
-      <!-- Animated mesh network illustration -->
-      <svg viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" style="color: var(--signal)">
-        <!-- Mesh links with travelling dashes -->
-        <line class="mesh-link" x1="60" y1="60" x2="180" y2="60"/>
-        <line class="mesh-link delay-1" x1="180" y1="60" x2="200" y2="160"/>
-        <line class="mesh-link delay-2" x1="200" y1="160" x2="120" y2="200"/>
-        <line class="mesh-link delay-3" x1="120" y1="200" x2="40" y2="160"/>
-        <line class="mesh-link delay-1" x1="40" y1="160" x2="60" y2="60"/>
-        <line class="mesh-link delay-2" x1="60" y1="60" x2="120" y2="120"/>
-        <line class="mesh-link delay-3" x1="180" y1="60" x2="120" y2="120"/>
-        <line class="mesh-link" x1="200" y1="160" x2="120" y2="120"/>
-        <line class="mesh-link delay-1" x1="40" y1="160" x2="120" y2="120"/>
-        <line class="mesh-link delay-2" x1="120" y1="200" x2="120" y2="120"/>
-
-        <!-- Nodes -->
-        <circle class="mesh-node" cx="60" cy="60" r="5" fill="var(--signal)"/>
-        <circle class="mesh-node delay-1" cx="180" cy="60" r="5" fill="var(--signal)"/>
-        <circle class="mesh-node delay-2" cx="200" cy="160" r="5" fill="var(--signal)"/>
-        <circle class="mesh-node delay-3" cx="120" cy="200" r="5" fill="var(--signal)"/>
-        <circle class="mesh-node delay-4" cx="40" cy="160" r="5" fill="var(--signal)"/>
-        <!-- Central command node -->
-        <circle cx="120" cy="120" r="10" fill="var(--signal)" opacity="0.18"/>
-        <circle cx="120" cy="120" r="6" fill="var(--signal)"/>
-        <circle cx="120" cy="120" r="2" fill="white"/>
-      </svg>
+    <div class="reveal">
+      <div class="photo-stack">
+        <figure class="ps-main">
+          <img src="assets/img/node-family.jpg" alt="Five rugged Meshtastic India mesh nodes with whip antennas, in black and olive drab cases" loading="eager" width="1500" height="843" />
+        </figure>
+        <figure class="ps-inset">
+          <img src="assets/img/rooftop-relay-node.jpg" class="op-upper" alt="A Meshtastic relay node with a high-gain antenna set up on a rooftop parapet, powered from a portable battery pack" loading="lazy" width="1125" height="1500" />
+        </figure>
+      </div>
     </div>
   </div>
+  <span class="hero-credit">Field imagery · Meshtastic India</span>
 </section>
 
 <!-- What is Meshtastic? -->
@@ -234,59 +221,25 @@
       </div>
       <div class="reveal">
         <div class="scene-grid" style="grid-template-columns: 1fr 1fr; margin-top: 0;">
-          <div class="scene-tile">
-            <div class="scene scene-tank">
-              <svg viewBox="0 0 80 60" fill="none" stroke="#ff9d2e" stroke-width="2" stroke-linecap="round">
-                <rect x="6" y="32" width="58" height="14" rx="2"/>
-                <rect x="22" y="22" width="30" height="12" rx="2"/>
-                <line x1="46" y1="26" x2="74" y2="22"/>
-                <circle cx="14" cy="48" r="4"/><circle cx="26" cy="48" r="4"/>
-                <circle cx="44" cy="48" r="4"/><circle cx="58" cy="48" r="4"/>
-                <line x1="36" y1="22" x2="36" y2="14"/>
-                <path d="M30 14 Q36 8 42 14" />
-              </svg>
-            </div>
+          <div class="photo-tile tactical">
+            <img src="assets/img/field-armour-trial.jpg" class="op-lower" alt="Mesh nodes and a rugged laptop laid out on a field table beside a main battle tank during an armoured unit trial" loading="lazy" width="576" height="1280" />
+            <span class="tag">Armoured</span>
             <div class="label"><strong>Armoured</strong><span>Tank &amp; APC crew comms</span></div>
           </div>
-          <div class="scene-tile">
-            <div class="scene scene-paratrooper">
-              <svg viewBox="0 0 80 80" fill="none" stroke="#ff9d2e" stroke-width="2" stroke-linecap="round">
-                <path d="M14 28 Q40 8 66 28"/>
-                <line x1="14" y1="28" x2="36" y2="46"/>
-                <line x1="30" y1="28" x2="38" y2="46"/>
-                <line x1="50" y1="28" x2="42" y2="46"/>
-                <line x1="66" y1="28" x2="44" y2="46"/>
-                <circle cx="40" cy="50" r="5"/>
-                <line x1="40" y1="55" x2="40" y2="68"/>
-                <line x1="40" y1="60" x2="34" y2="66"/>
-                <line x1="40" y1="60" x2="46" y2="66"/>
-              </svg>
-            </div>
-            <div class="label"><strong>Airborne</strong><span>Paratrooper drop &amp; rally</span></div>
+          <div class="photo-tile tactical">
+            <img src="assets/img/carrier-front.jpg" class="op-high" alt="Operator wearing a plate carrier with a Meshtastic node mounted on the chest panel" loading="lazy" width="1125" height="1500" />
+            <span class="tag">Dismounted</span>
+            <div class="label"><strong>Dismounted</strong><span>Plate-carrier &amp; patrol nodes</span></div>
           </div>
-          <div class="scene-tile">
-            <div class="scene scene-base">
-              <svg viewBox="0 0 80 60" fill="none" stroke="#ff9d2e" stroke-width="2" stroke-linecap="round">
-                <path d="M10 50 L40 18 L70 50 Z"/>
-                <line x1="20" y1="50" x2="20" y2="38"/>
-                <line x1="60" y1="50" x2="60" y2="38"/>
-                <rect x="36" y="36" width="8" height="14"/>
-                <line x1="40" y1="18" x2="40" y2="6"/>
-                <path d="M40 6 L46 10 L40 14"/>
-              </svg>
-            </div>
-            <div class="label"><strong>Forward Base</strong><span>Camp &amp; perimeter mesh</span></div>
+          <div class="photo-tile tactical">
+            <img src="assets/img/install-ladakh-team.jpg" class="op-lower" alt="Solar and wind powered mast node installed at a high-altitude location, with the installation team alongside" loading="lazy" width="1125" height="1500" />
+            <span class="tag">Forward Base</span>
+            <div class="label"><strong>Forward Base</strong><span>Solar mast &amp; perimeter mesh</span></div>
           </div>
-          <div class="scene-tile">
-            <div class="scene scene-border">
-              <svg viewBox="0 0 80 60" fill="none" stroke="#ff9d2e" stroke-width="2" stroke-linecap="round">
-                <path d="M4 50 L20 30 L36 46 L52 22 L70 38 L78 30"/>
-                <line x1="14" y1="14" x2="14" y2="50"/>
-                <path d="M14 14 L34 18 L14 24"/>
-                <line x1="60" y1="50" x2="60" y2="50"/>
-              </svg>
-            </div>
-            <div class="label"><strong>Border</strong><span>LP/OP and patrol nets</span></div>
+          <div class="photo-tile tactical">
+            <img src="assets/img/deployment-case-loaded.jpg" alt="Transit case with cut foam holding mesh nodes, a command display and spare antennas" loading="lazy" width="843" height="1500" />
+            <span class="tag">Deployable</span>
+            <div class="label"><strong>Deployable</strong><span>Section kit in one case</span></div>
           </div>
         </div>
       </div>
@@ -327,16 +280,8 @@
       </div>
 
       <div class="product-card reveal">
-        <div class="product-card-visual">
-          <svg viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <rect x="22" y="14" width="56" height="60" rx="6"/>
-            <rect x="30" y="22" width="40" height="22" rx="2"/>
-            <circle cx="50" cy="56" r="4"/>
-            <line x1="50" y1="14" x2="50" y2="6"/>
-            <path d="M44 6 L50 2 L56 6"/>
-            <rect x="36" y="64" width="8" height="6" rx="1"/>
-            <rect x="56" y="64" width="8" height="6" rx="1"/>
-          </svg>
+        <div class="product-card-visual has-photo">
+          <img src="assets/img/node-family.jpg" alt="Rugged cased Meshtastic nodes in black and olive drab, each with a whip antenna and front status display" loading="lazy" width="1500" height="843" />
         </div>
         <div class="product-card-body">
           <span class="product-tag">Field Operator</span>
@@ -348,16 +293,8 @@
       </div>
 
       <div class="product-card reveal">
-        <div class="product-card-visual tactical">
-          <svg viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M30 18 Q50 4 70 18 L70 44 Q70 56 50 60 Q30 56 30 44 Z"/>
-            <rect x="42" y="32" width="16" height="14" rx="2"/>
-            <circle cx="50" cy="64" r="3"/>
-            <line x1="50" y1="18" x2="50" y2="10"/>
-            <path d="M44 10 L50 6 L56 10"/>
-            <circle cx="38" cy="22" r="2" fill="currentColor"/>
-            <circle cx="62" cy="22" r="2" fill="currentColor"/>
-          </svg>
+        <div class="product-card-visual tactical has-photo">
+          <img src="assets/img/carrier-node-detail.jpg" class="op-upper" alt="Low-profile tan node mounted on the front panel of a plate carrier, close up" loading="lazy" width="720" height="1160" />
         </div>
         <div class="product-card-body">
           <span class="product-tag amber">Tactical / Helmet-Mount</span>
@@ -369,18 +306,8 @@
       </div>
 
       <div class="product-card reveal">
-        <div class="product-card-visual tactical">
-          <svg viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <rect x="10" y="10" width="80" height="60" rx="4"/>
-            <rect x="18" y="18" width="64" height="32" rx="2"/>
-            <line x1="22" y1="56" x2="78" y2="56"/>
-            <circle cx="26" cy="62" r="2" fill="currentColor"/>
-            <circle cx="34" cy="62" r="2"/>
-            <circle cx="42" cy="62" r="2"/>
-            <line x1="50" y1="60" x2="78" y2="60"/>
-            <line x1="50" y1="64" x2="78" y2="64"/>
-            <path d="M30 30 L36 28 L42 32 L48 26 L54 30 L60 28 L66 32 L72 28" />
-          </svg>
+        <div class="product-card-visual tactical has-photo">
+          <img src="assets/img/deployment-case-loaded.jpg" alt="Open transit case with custom-cut foam holding mesh nodes, a mast node, spare antennas and rugged handhelds" loading="lazy" width="843" height="1500" />
         </div>
         <div class="product-card-body">
           <span class="product-tag amber">Section / Battalion</span>
@@ -389,6 +316,39 @@
           <div class="product-price">₹8,20,000<small>full kit · GST extra</small></div>
           <a href="products.html#kit" class="btn btn-outline">Specifications →</a>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trackers & mounting -->
+<section class="section">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow amber">Trackers &amp; Mounting</span>
+        <h2>One tracker. Twelve ways to mount it.</h2>
+        <p class="lead">Our trackers use the standard two-prong GoPro interface, so the same device goes on a helmet, a weapon rail, a chest harness, a handlebar, a vehicle panel or an airframe — using mounts you can buy anywhere and replace in the field.</p>
+        <div class="badges">
+          <span class="badge amber">Helmet</span>
+          <span class="badge amber">Rail / Picatinny</span>
+          <span class="badge amber">Chest Harness</span>
+          <span class="badge amber">Handlebar</span>
+          <span class="badge amber">Magnetic</span>
+          <span class="badge amber">Aircraft</span>
+        </div>
+        <p style="margin-top:24px;">Position, messages and markers push straight into ATAK, iTAK and WinTAK — pre-installed and channel-mapped before the kit ships.</p>
+        <div style="margin-top:28px;">
+          <a href="trackers.html" class="btn btn-amber">Trackers &amp; Mounting Options
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="reveal">
+        <figure class="photo-frame">
+          <img src="assets/img/mount-options-chart.jpg" alt="Chart showing a helmet-mounted tracker and twelve mounting configurations, all using standard GoPro mounts" loading="lazy" width="1500" height="1000" />
+          <figcaption>Twelve mounting configurations from one device — every one a standard, off-the-shelf GoPro mount.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
@@ -479,6 +439,60 @@
   </div>
 </section>
 
+<!-- Field gallery -->
+<section class="section section-alt" id="field">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">From the Field</span>
+      <h2>Our own hardware, in the places it has to work.</h2>
+      <p class="lead">Not renders. These are Meshtastic India nodes, kits and installations photographed during trials, installs and operator training — on rooftops, at high altitude, on armour, and on the body.</p>
+    </div>
+
+    <div class="gallery">
+      <div class="photo-tile wide span-2 reveal">
+        <img src="assets/img/armour-column-wide.jpg" alt="An armoured column of tanks, infantry combat vehicles and support trucks formed up in heavy morning fog" loading="lazy" width="1500" height="843" />
+        <span class="tag">Armoured Trial</span>
+        <div class="label"><strong>Zero-visibility formation</strong><span>Fog thick enough to break line of sight — the mesh does not care</span></div>
+      </div>
+      <div class="photo-tile portrait reveal">
+        <img src="assets/img/rooftop-relay-node.jpg" class="op-upper" alt="Relay node with a high-gain whip antenna clamped to a rooftop parapet, running off a portable power bank" loading="lazy" width="1125" height="1500" />
+        <span class="tag">Relay</span>
+        <div class="label"><strong>Rooftop relay</strong><span>Power bank, whip antenna, whole-campus coverage</span></div>
+      </div>
+      <div class="photo-tile portrait reveal">
+        <img src="assets/img/install-ladakh-team.jpg" class="op-lower" alt="Solar and wind powered mast node installed at high altitude, installation team standing alongside" loading="lazy" width="1125" height="1500" />
+        <span class="tag">High Altitude</span>
+        <div class="label"><strong>Solar-wind mast node</strong><span>Self-powered gateway, installed and handed over on site</span></div>
+      </div>
+      <div class="photo-tile portrait reveal">
+        <img src="assets/img/carrier-side.jpg" class="op-upper" alt="Side view of an operator wearing a plate carrier with two stowed antennas in the rear pouch" loading="lazy" width="1125" height="1500" />
+        <span class="tag">Worn</span>
+        <div class="label"><strong>Carrier-mounted</strong><span>Node on the chest panel, antennas stowed at the back</span></div>
+      </div>
+      <div class="photo-tile reveal">
+        <img src="assets/img/training-brief-leh.jpg" alt="Operator training session in a control tower, instructor at a whiteboard and workstation with personnel seated" loading="lazy" width="1500" height="1125" />
+        <span class="tag">Training</span>
+        <div class="label"><strong>Operator training</strong><span>Every deployment ships with hands-on instruction</span></div>
+      </div>
+      <div class="photo-tile reveal">
+        <img src="assets/img/deployment-case-foam.jpg" alt="Transit case with custom-cut foam inserts shaped for nodes, antennas and a display" loading="lazy" width="1125" height="1500" />
+        <span class="tag">Kitting</span>
+        <div class="label"><strong>Cut-to-fit foam</strong><span>Every kit crated to its own contents, not a generic tray</span></div>
+      </div>
+      <div class="photo-tile reveal">
+        <img src="assets/img/node-scale-pen.jpg" class="op-upper" alt="Compact sealed mesh node laid on a cutting mat next to a pen for size comparison" loading="lazy" width="843" height="1500" />
+        <span class="tag">Scale</span>
+        <div class="label"><strong>Pocket format</strong><span>Shown against a pen — this is the whole radio</span></div>
+      </div>
+    </div>
+
+    <p class="privacy-note reveal">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+      <span>Faces in these photographs are deliberately obscured, and locations, units and customers are not identified. Detailed references are available to qualified buyers on request.</span>
+    </p>
+  </div>
+</section>
+
 <!-- CTA -->
 <div class="cta-banner">
   <div>
@@ -524,6 +538,9 @@
         <ul>
           <li><a href="about.html">About Us</a></li>
           <li><a href="products.html">Products</a></li>
+      <li><a href="trackers.html">Trackers</a></li>
+          <li><a href="trackers.html">Trackers &amp; Mounts</a></li>
+          <li><a href="atak.html">ATAK Integration</a></li>
           <li><a href="defense.html">Defence Solutions</a></li>
           <li><a href="applications.html">Applications</a></li>
           <li><a href="projects.html">Projects</a></li>
@@ -544,7 +561,7 @@
           <li><a href="https://meshtastic.org/" rel="noopener" target="_blank">meshtastic.org ↗</a></li>
           <li><a href="https://meshtastic.org/docs/" rel="noopener" target="_blank">Documentation ↗</a></li>
           <li><a href="https://github.com/meshtastic" rel="noopener" target="_blank">GitHub ↗</a></li>
-          <li><a href="contact.html">Request Demo</a></li>
+          <li><a href="contact.html">Request a Quote</a></li>
         </ul>
       </div>
     </div>

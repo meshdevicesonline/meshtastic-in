@@ -805,3 +805,314 @@ section:not(.section-dark):not(.hero):not(.page-hero) .badge {
 .code-block .k { color: var(--signal); }
 .code-block .c { color: var(--steel-light); font-style: italic; }
 .code-block .s { color: var(--amber); }
+
+/* ============================================================
+   Photography — added with the field-photo redesign
+   ============================================================ */
+
+/* Hero with a photograph behind it */
+.hero.hero-photo {
+  padding: 0;
+  background: var(--navy);
+}
+.hero-photo .hero-media {
+  position: absolute; inset: 0;
+  overflow: hidden;
+}
+.hero-photo .hero-media img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: center 42%;
+  filter: saturate(0.85) contrast(1.05);
+}
+.hero-photo .hero-media::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(100deg, rgba(7,16,30,0.94) 0%, rgba(7,16,30,0.86) 42%, rgba(7,16,30,0.55) 70%, rgba(7,16,30,0.65) 100%),
+    radial-gradient(900px 500px at 88% 10%, rgba(46,230,166,0.20), transparent 62%);
+}
+.hero-photo .hero-grid {
+  position: relative; z-index: 2;
+  padding: 118px 0 96px;
+  grid-template-columns: 1.05fr 0.95fr;
+}
+@media (max-width: 880px) {
+  .hero-photo .hero-grid { padding: 76px 0 60px; grid-template-columns: 1fr; }
+  .hero-photo .hero-media img { object-position: center 35%; }
+}
+
+/* Small caption pinned into the hero, crediting the photo */
+.hero-credit {
+  position: absolute; right: 24px; bottom: 20px; z-index: 3;
+  display: flex; align-items: center; gap: 9px;
+  font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: rgba(255,255,255,0.62);
+  background: rgba(7,16,30,0.5);
+  border: 1px solid var(--line);
+  padding: 7px 13px; border-radius: 999px;
+  backdrop-filter: blur(8px);
+}
+.hero-credit::before {
+  content: ""; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--signal); box-shadow: 0 0 8px var(--signal);
+}
+@media (max-width: 700px) { .hero-credit { display: none; } }
+
+/* Stacked photo montage for the hero's right column */
+.photo-stack { position: relative; aspect-ratio: 1 / 1; }
+.photo-stack figure {
+  position: absolute; margin: 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.14);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+  background: var(--navy-2);
+}
+.photo-stack figure img { width: 100%; height: 100%; object-fit: cover; }
+.photo-stack .ps-main  { inset: 0 14% 18% 0; }
+.photo-stack .ps-inset { right: 0; bottom: 0; width: 52%; aspect-ratio: 4 / 3; }
+@media (max-width: 880px) { .photo-stack { aspect-ratio: 4 / 3; } }
+
+/* Generic photo tile — replaces the old SVG .scene tiles */
+.photo-tile {
+  position: relative; display: block;
+  border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--line-dark);
+  background: var(--navy-2);
+  aspect-ratio: 4 / 3;
+  transition: transform 0.25s, box-shadow 0.2s, border-color 0.2s;
+}
+.photo-tile:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--signal-2); }
+.photo-tile.tactical:hover { border-color: var(--amber); }
+.photo-tile > img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.photo-tile:hover > img { transform: scale(1.045); }
+.photo-tile::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(7,16,30,0.92) 0%, rgba(7,16,30,0.45) 38%, rgba(7,16,30,0.05) 68%);
+}
+.photo-tile .label {
+  position: absolute; left: 18px; right: 18px; bottom: 15px; z-index: 2;
+  color: var(--white);
+}
+.photo-tile .label strong {
+  display: block; font-family: var(--font-display);
+  font-size: 1rem; margin-bottom: 2px;
+}
+.photo-tile .label span { font-size: 0.8rem; color: #cbd6e6; }
+.photo-tile .tag {
+  position: absolute; top: 14px; left: 14px; z-index: 2;
+  padding: 5px 11px; border-radius: 6px;
+  background: rgba(7,16,30,0.72);
+  border: 1px solid var(--line);
+  color: var(--signal); font-size: 0.68rem;
+  font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  backdrop-filter: blur(8px);
+}
+.photo-tile.tactical .tag { color: var(--amber); }
+.photo-tile.portrait { aspect-ratio: 3 / 4; }
+.photo-tile.wide { aspect-ratio: 16 / 9; }
+
+/* Product card visual, now a photograph */
+.product-card-visual.has-photo { background: var(--navy-2); }
+.product-card-visual.has-photo img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.product-card-visual.has-photo::before { display: none; }
+.product-card:hover .product-card-visual.has-photo img { transform: scale(1.04); }
+
+/* Framed photo used beside body copy in two-col sections */
+.photo-frame {
+  margin: 0; border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--line-dark);
+  box-shadow: var(--shadow);
+  background: var(--navy-2);
+}
+.section-dark .photo-frame { border-color: var(--line); }
+.photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo-frame.fixed-43 { aspect-ratio: 4 / 3; }
+.photo-frame.fixed-34 { aspect-ratio: 3 / 4; }
+.photo-frame figcaption {
+  padding: 12px 16px; font-size: 0.82rem; color: var(--steel);
+  background: var(--white); border-top: 1px solid var(--line-dark);
+}
+.section-dark .photo-frame figcaption,
+.section-alt .photo-frame figcaption { background: rgba(255,255,255,0.04); color: #b8c4d6; border-top-color: var(--line); }
+.section-alt .photo-frame figcaption { background: var(--white); color: var(--steel); border-top-color: var(--line-dark); }
+
+/* Pair of photos side by side */
+.photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 560px) { .photo-pair { grid-template-columns: 1fr; } }
+
+/* Field gallery — mixed-orientation masonry-ish grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px; margin-top: 48px;
+}
+.gallery .photo-tile.span-2 { grid-column: span 2; }
+@media (max-width: 700px) { .gallery .photo-tile.span-2 { grid-column: span 1; } }
+
+/* Note that faces in field photography are deliberately obscured */
+.privacy-note {
+  display: flex; align-items: flex-start; gap: 12px;
+  margin-top: 32px; padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  background: rgba(46,230,166,0.07);
+  border: 1px solid rgba(46,230,166,0.22);
+  color: var(--steel); font-size: 0.88rem;
+  max-width: 720px;
+}
+.section-dark .privacy-note,
+.hero .privacy-note { background: rgba(46,230,166,0.09); border-color: rgba(46,230,166,0.25); color: #b8c4d6; }
+.privacy-note svg { flex: 0 0 auto; margin-top: 2px; color: var(--signal-2); }
+.section-dark .privacy-note svg { color: var(--signal); }
+
+/* --- Photography refinements --- */
+
+/* Uniform-height gallery rows: tiles fill a fixed row so mixed-orientation
+   source photos still line up. The wide tile spans two columns, same height. */
+.gallery {
+  grid-auto-rows: 258px;
+  align-items: stretch;
+}
+.gallery .photo-tile {
+  aspect-ratio: auto;
+  height: 100%;
+}
+@media (max-width: 700px) { .gallery { grid-auto-rows: 230px; } }
+
+/* Crop anchors — portrait source photos need the subject held above centre
+   when they are cropped into a landscape tile. */
+.op-high   > img, img.op-high   { object-position: center 26%; }
+.op-upper  > img, img.op-upper  { object-position: center 36%; }
+.op-lower  > img, img.op-lower  { object-position: center 62%; }
+
+/* Let a little more of the hero photograph through on the right */
+.hero-photo .hero-media::after {
+  background:
+    linear-gradient(100deg, rgba(7,16,30,0.93) 0%, rgba(7,16,30,0.84) 40%, rgba(7,16,30,0.42) 68%, rgba(7,16,30,0.52) 100%),
+    radial-gradient(900px 500px at 88% 12%, rgba(46,230,166,0.18), transparent 62%);
+}
+.hero-photo .hero-media img { filter: saturate(0.9) contrast(1.12) brightness(1.14); }
+
+/* Hero montage: landscape lead image reads better than a square crop */
+.photo-stack { aspect-ratio: 4 / 3.4; }
+.photo-stack .ps-main  { inset: 0 10% 26% 0; }
+.photo-stack .ps-inset { width: 46%; aspect-ratio: 3 / 4; }
+@media (max-width: 880px) { .photo-stack { aspect-ratio: 4 / 3.2; } }
+
+/* Constrain framed photos inside two-column sections so a portrait source
+   photo cannot blow the column height out relative to its body copy. */
+.two-col .photo-frame img { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; }
+.two-col .photo-pair .photo-frame img { aspect-ratio: 3 / 4; }
+.two-col .reveal > .photo-frame + .photo-frame img { aspect-ratio: 16 / 9; }
+.two-col { align-items: start; }
+.two-col > .reveal { align-self: center; }
+
+/* ============================================================
+   Trackers & mounting
+   ============================================================ */
+
+/* Twelve mounting configurations, as a dense icon grid */
+.mount-grid {
+  display: grid;
+  /* 240px floor lands exactly 4 across in the 1200px container: 3 clean rows of 12 */
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px; margin-top: 36px;
+}
+.mount {
+  display: flex; flex-direction: column;
+  padding: 20px 18px;
+  background: var(--white);
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius-sm);
+  transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+}
+.mount:hover {
+  transform: translateY(-3px);
+  border-color: var(--amber);
+  box-shadow: var(--shadow);
+}
+.mount svg { width: 30px; height: 30px; color: var(--amber); margin-bottom: 12px; }
+.mount strong {
+  font-family: var(--font-display); font-size: 0.98rem;
+  color: var(--navy); margin-bottom: 3px;
+}
+.mount span { font-size: 0.82rem; color: var(--steel); line-height: 1.45; }
+.section-dark .mount { background: rgba(255,255,255,0.03); border-color: var(--line); }
+.section-dark .mount strong { color: var(--white); }
+.section-dark .mount span { color: #b8c4d6; }
+
+/* Horizontal capability strip under the mount grid */
+.spec-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px; margin-top: 32px;
+  padding: 22px; border-radius: var(--radius);
+  background: var(--white);
+  border: 1px solid var(--line-dark);
+}
+.spec-strip > div { display: flex; flex-direction: column; gap: 2px; }
+.spec-strip svg { width: 24px; height: 24px; color: var(--signal-deep); margin-bottom: 8px; }
+.spec-strip strong { font-family: var(--font-display); font-size: 0.94rem; color: var(--navy); }
+.spec-strip span { font-size: 0.8rem; color: var(--steel); }
+
+/* Off-the-shelf vs custom-built comparison cards */
+.offer-card {
+  height: 100%;
+  padding: 34px 32px;
+  border-radius: var(--radius);
+  background: var(--white);
+  border: 1px solid var(--line-dark);
+  border-top: 4px solid var(--signal-2);
+  box-shadow: var(--shadow);
+}
+.offer-card.amber { border-top-color: var(--amber); }
+.offer-tag {
+  display: inline-block;
+  font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--signal-deep); margin-bottom: 10px;
+}
+.offer-tag.amber { color: var(--amber-deep); }
+.offer-card h3 { margin-bottom: 12px; font-size: 1.3rem; }
+.offer-card > p { color: var(--steel); font-size: 0.96rem; }
+.offer-card .product-list { margin-top: 20px; }
+.offer-card .btn { margin-top: 4px; }
+.offer-card.amber .product-list li::before {
+  background: linear-gradient(135deg, var(--amber), var(--amber-deep));
+}
+.section-dark .offer-card { background: rgba(255,255,255,0.03); border-color: var(--line); }
+.section-dark .offer-card h3 { color: var(--white); }
+.section-dark .offer-card > p { color: #b8c4d6; }
+
+/* Offer cards must sit top-aligned and equal height, overriding the
+   centre-alignment used by ordinary two-column sections. */
+.reveal:has(> .offer-card) { align-self: stretch; }
+.offer-card { display: flex; flex-direction: column; }
+.offer-card .btn { margin-top: auto; align-self: flex-start; }
+
+/* In a flex <li>, a leading <strong> becomes its own anonymous flex item and
+   gets its own column. Lay these rows out as blocks with an absolute tick so
+   the label and the text that follows stay on one line. */
+.offer-card .product-list li {
+  display: block; position: relative;
+  padding-left: 26px;
+}
+.offer-card .product-list li::before {
+  position: absolute; left: 0; top: 4px; margin-top: 0;
+}
+.offer-card .product-list li strong { color: var(--navy); }
+
+/* Nine nav items need tighter spacing between the mobile breakpoint and
+   the point where the 1200px container has room to spare. */
+@media (max-width: 1240px) and (min-width: 981px) {
+  .nav-links a { padding: 8px 10px; font-size: 0.875rem; }
+  .nav-cta { padding: 9px 14px !important; }
+  .brand { font-size: 1.05rem; }
+}

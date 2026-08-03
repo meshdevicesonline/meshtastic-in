@@ -33,6 +33,8 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="products.html">Products</a></li>
+      <li><a href="trackers.html">Trackers</a></li>
+      <li><a href="atak.html">ATAK</a></li>
       <li><a href="defense.html">Defence</a></li>
       <li><a href="applications.html">Applications</a></li>
       <li><a href="projects.html">Projects</a></li>
@@ -47,18 +49,39 @@
 
 <main>
 
-<section class="page-hero tactical">
-  <div class="container">
-    <span class="eyebrow amber">Defence &amp; Paramilitary</span>
-    <h1>Tactical mesh comms for tanks, troops &amp; paratroopers.</h1>
-    <p>From an APC moving in a column, to a stick of paratroopers in free-fall, to a section clearing a building — Meshtastic India builds purpose-fit kits that go where MANET, satcom and cellular cannot follow. ATAK-integrated, AES-256 encrypted, key-rolled, and ready out of the box.</p>
-    <div class="hero-ctas" style="justify-content:center;">
-      <a href="contact.html" class="btn btn-amber">Request Defence Brief
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </a>
-      <a href="#kits" class="btn btn-ghost">See Tactical Kits</a>
+<section class="hero hero-photo">
+  <div class="hero-media" aria-hidden="true">
+    <img src="assets/img/armour-column-fog.jpg" alt="" fetchpriority="high" width="1500" height="843" />
+  </div>
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="eyebrow amber">Defence &amp; Paramilitary</span>
+      <h1>Tactical mesh comms for tanks, troops &amp; paratroopers.</h1>
+      <p class="lead">From an APC moving in a column, to a stick of paratroopers in free-fall, to a section clearing a building — Meshtastic India builds purpose-fit kits that go where MANET, satcom and cellular cannot follow. ATAK-integrated, AES-256 encrypted, key-rolled, and ready out of the box.</p>
+      <div class="hero-ctas">
+        <a href="contact.html" class="btn btn-amber">Request Defence Brief
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#kits" class="btn btn-ghost">See Tactical Kits</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>AES-256</strong><span>KEY-ROLLED CHANNELS</span></div>
+        <div class="stat"><strong>ATAK</strong><span>PLUGIN PRE-INSTALLED</span></div>
+        <div class="stat"><strong>IP67</strong><span>CARRIER-MOUNT NODES</span></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="photo-stack">
+        <figure class="ps-main">
+          <img src="assets/img/field-armour-trial.jpg" class="op-lower" alt="Mesh nodes, cabling and a rugged laptop laid out on a field table in front of a main battle tank during an armoured unit trial" loading="eager" width="576" height="1280" />
+        </figure>
+        <figure class="ps-inset">
+          <img src="assets/img/carrier-node-detail.jpg" class="op-upper" alt="Low-profile node mounted on the front panel of a plate carrier" loading="lazy" width="720" height="1160" />
+        </figure>
+      </div>
     </div>
   </div>
+  <span class="hero-credit">Armoured unit trial · Meshtastic India</span>
 </section>
 
 <!-- Why Meshtastic for tactical -->
@@ -152,24 +175,9 @@
 
       <!-- Paratrooper -->
       <div class="case-card reveal" style="background: rgba(255,255,255,0.03); border-color: var(--line);">
-        <div class="case-visual scene-paratrooper tactical">
+        <div class="case-visual tactical">
           <span class="badge-tag">Kit-AB</span>
-          <div style="position:absolute;inset:0;display:grid;place-items:center;">
-            <svg width="55%" viewBox="0 0 100 100" fill="none" stroke="#ff9d2e" stroke-width="2" stroke-linecap="round">
-              <path d="M16 32 Q50 8 84 32"/>
-              <line x1="16" y1="32" x2="42" y2="54"/>
-              <line x1="36" y1="32" x2="46" y2="54"/>
-              <line x1="64" y1="32" x2="54" y2="54"/>
-              <line x1="84" y1="32" x2="58" y2="54"/>
-              <circle cx="50" cy="58" r="6"/>
-              <line x1="50" y1="64" x2="50" y2="82"/>
-              <line x1="50" y1="72" x2="42" y2="80"/>
-              <line x1="50" y1="72" x2="58" y2="80"/>
-              <!-- helmet node indicator -->
-              <circle cx="50" cy="58" r="2.5" fill="#ff9d2e"/>
-              <path d="M50 56 Q56 50 60 54" stroke-dasharray="1 2" opacity=".7"/>
-            </svg>
-          </div>
+          <img src="assets/img/paratrooper-single.jpg" alt="Two paratroopers descending under canopy against a clear sky" loading="lazy" width="1014" height="693" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
         </div>
         <div class="case-body" style="color: #cfd8e8;">
           <h3 style="color: var(--white);">Airborne / Paratrooper Kit (Kit-AB)</h3>
@@ -329,6 +337,11 @@
           <li>Pre-loaded offline maps for your area of operations</li>
           <li>Optional CoT (Cursor on Target) bridge to higher echelons</li>
         </ul>
+        <div style="margin-top:28px;">
+          <a href="atak.html" class="btn btn-amber">ATAK Integration &amp; Secure EUD
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
       </div>
       <div class="reveal">
         <div class="code-block">
@@ -406,6 +419,45 @@
   </div>
 </section>
 
+<!-- Fielded -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow amber">Fielded</span>
+      <h2>Trialled on armour, worn on the body, installed on the mast.</h2>
+      <p class="lead">We do not hand over a carton and leave. Kits are integrated on the platform, worn and adjusted with the operators who will carry them, installed at the site, and handed over only after the unit has run the mesh themselves.</p>
+    </div>
+
+    <div class="gallery">
+      <div class="photo-tile tactical reveal">
+        <img src="assets/img/field-armour-trial.jpg" class="op-lower" alt="Nodes, cabling and a rugged laptop laid out on a field table beside a main battle tank" loading="lazy" width="576" height="1280" />
+        <span class="tag">Armour</span>
+        <div class="label"><strong>Platform integration</strong><span>Node fit, antenna placement and crew net checked on the vehicle</span></div>
+      </div>
+      <div class="photo-tile tactical reveal">
+        <img src="assets/img/carrier-front.jpg" class="op-high" alt="Operator in a plate carrier with a node mounted on the front panel, front view" loading="lazy" width="1125" height="1500" />
+        <span class="tag">Worn Fit</span>
+        <div class="label"><strong>Carrier fitting</strong><span>Mount position set so it clears pouches, weapon and helmet line</span></div>
+      </div>
+      <div class="photo-tile tactical reveal">
+        <img src="assets/img/training-brief-leh.jpg" alt="Operator training session in a control tower — instructor at a whiteboard and workstation with personnel seated and taking notes" loading="lazy" width="1500" height="1125" />
+        <span class="tag">Training</span>
+        <div class="label"><strong>Operator training</strong><span>Channel keying, ATAK pairing and fault-finding, taught on site</span></div>
+      </div>
+      <div class="photo-tile tactical reveal">
+        <img src="assets/img/install-ladakh-team.jpg" class="op-lower" alt="Mast with solar panels and a wind turbine installed at a high-altitude site, installation team alongside" loading="lazy" width="1125" height="1500" />
+        <span class="tag">Install</span>
+        <div class="label"><strong>Site installation</strong><span>Self-powered mast gateways commissioned and handed over</span></div>
+      </div>
+    </div>
+
+    <p class="privacy-note reveal">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+      <span>Faces, name tapes, units and locations are obscured or withheld on this public page. Unredacted references and trial reports are released only to verified buyers against a service letter.</span>
+    </p>
+  </div>
+</section>
+
 <!-- Procurement -->
 <section class="section section-dark">
   <div class="container">
@@ -416,8 +468,8 @@
     </div>
     <div class="steps">
       <div class="step reveal">
-        <h3>Brief &amp; Demo</h3>
-        <p>Walk-through of capabilities at your unit, typically with a 6-radio loaner mesh you can test in your own terrain.</p>
+        <h3>Unit Brief</h3>
+        <p>Capability walk-through at your unit, with a 6-radio loaner mesh issued for you to run in your own terrain.</p>
       </div>
       <div class="step reveal">
         <h3>Trial Deployment</h3>
@@ -438,7 +490,7 @@
 <div class="cta-banner">
   <div>
     <h2>Ready for a unit-level brief?</h2>
-    <p>Send a service letter or unit indent on letterhead and we'll arrange an in-person demo, including a loaner mesh you can run end-to-end yourself.</p>
+    <p>Send a service letter or unit indent on letterhead and we'll arrange an in-person brief at your location, including a loaner mesh you can run end-to-end yourself.</p>
   </div>
   <div class="ctas">
     <a href="contact.html" class="btn btn-amber">Request Defence Brief</a>
@@ -468,6 +520,9 @@
         <ul>
           <li><a href="about.html">About Us</a></li>
           <li><a href="products.html">Products</a></li>
+      <li><a href="trackers.html">Trackers</a></li>
+          <li><a href="trackers.html">Trackers &amp; Mounts</a></li>
+          <li><a href="atak.html">ATAK Integration</a></li>
           <li><a href="defense.html">Defence Solutions</a></li>
           <li><a href="applications.html">Applications</a></li>
           <li><a href="projects.html">Projects</a></li>
