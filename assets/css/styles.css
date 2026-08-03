@@ -39,7 +39,9 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-img { max-width: 100%; display: block; }
+/* height:auto is load-bearing — every <img> carries width/height attributes,
+   and without it those attributes fight max-width and squash the image. */
+img { max-width: 100%; height: auto; display: block; }
 a { color: var(--signal-deep); text-decoration: none; }
 a:hover { color: var(--signal-2); }
 
@@ -832,11 +834,13 @@ section:not(.section-dark):not(.hero):not(.page-hero) .badge {
 }
 .hero-photo .hero-grid {
   position: relative; z-index: 2;
-  padding: 118px 0 96px;
+  /* padding-block only — the shorthand would wipe .container's side gutters
+     and run hero text into the screen edge on narrow viewports */
+  padding-block: 118px 96px;
   grid-template-columns: 1.05fr 0.95fr;
 }
 @media (max-width: 880px) {
-  .hero-photo .hero-grid { padding: 76px 0 60px; grid-template-columns: 1fr; }
+  .hero-photo .hero-grid { padding-block: 76px 60px; grid-template-columns: 1fr; }
   .hero-photo .hero-media img { object-position: center 35%; }
 }
 
@@ -1116,3 +1120,49 @@ section:not(.section-dark):not(.hero):not(.page-hero) .badge {
   .nav-cta { padding: 9px 14px !important; }
   .brand { font-size: 1.05rem; }
 }
+
+/* ============================================================
+   Display fixes — images were being cropped into, not shown
+   ============================================================ */
+
+/* Catalogue visuals show the whole product. Cropping into a product shot to
+   fill a 4:3 tile is what made the mounting chart and keychain unreadable. */
+.product-card-visual.has-photo { background: var(--navy-2); }
+.product-card-visual.has-photo img {
+  object-fit: contain;
+  padding: 10px;
+}
+
+/* Framed figures: never crop. Bound the height so a portrait source cannot
+   blow its column out, and letterbox inside that bound instead. */
+.photo-frame img { width: 100%; height: auto; object-fit: contain; }
+.two-col .photo-frame img,
+.two-col .photo-pair .photo-frame img,
+.two-col .reveal > .photo-frame + .photo-frame img {
+  aspect-ratio: auto;
+  max-height: 430px;
+  object-fit: contain;
+  background: var(--off);
+}
+.section-dark .photo-frame img { background: rgba(255,255,255,0.04); }
+
+/* Hero montage: the lead image is a product line-up, so show all of it */
+.photo-stack .ps-main img { object-fit: contain; background: var(--navy-2); }
+.photo-stack .ps-inset img { object-fit: cover; }
+
+/* Narrow-viewport guards: hero stats and mount tiles were forcing the page
+   wider than the screen, which cut every section off at the right edge. */
+@media (max-width: 560px) {
+  .hero-stats { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .hero-stats .stat strong { font-size: 1.5rem; }
+  .mount-grid { grid-template-columns: 1fr 1fr; }
+  .spec-strip { grid-template-columns: 1fr 1fr; }
+  .cta-banner { padding: 32px 22px; }
+  .section { padding: 64px 0; }
+}
+@media (max-width: 400px) {
+  .hero-stats { grid-template-columns: 1fr; }
+  .mount-grid, .spec-strip { grid-template-columns: 1fr; }
+}
+/* Nothing should ever scroll the page sideways */
+html, body { overflow-x: clip; }

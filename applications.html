@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Applications | Meshtastic India</title>
-  <meta name="description" content="Civilian use cases for Meshtastic mesh radio in India — search &amp; rescue, disaster response, expeditions, estate &amp; campus security, marine, citizen preparedness." />
+  <meta name="description" content="Civilian use cases for Meshtastic mesh radio in India — search &amp; rescue, disaster response, expeditions, estate &amp; campus security, drone and UAV tracking, marine, citizen preparedness." />
   <meta name="theme-color" content="#07101e" />
   <link rel="canonical" href="https://www.meshtastic.in/applications.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -205,7 +205,52 @@
 </section>
 
 <!-- Marine -->
-<section class="section" id="marine">
+<!-- Drone / UAV -->
+<section class="section" id="drone">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Drone &amp; UAV Tracking</span>
+        <h2>Know where the airframe is, even when the link is gone.</h2>
+        <p>Survey flights, powerline and pipeline inspection, crop work, SAR spotting, forestry — the same failure keeps recurring: the control link drops, and with it every idea of where the aircraft is. A tracker on the airframe reports on its own radio through the mesh, independent of the flight link, and keeps beaconing after a forced landing so the aircraft can actually be recovered.</p>
+        <ul class="product-list">
+          <li>Position relayed hop by hop — works beyond the control link's range</li>
+          <li>Keeps reporting after a flyaway, a link loss or a hard landing</li>
+          <li>Whole flight of aircraft on one map, alongside ground teams</li>
+          <li>Compact and light enough for multirotor and fixed-wing payloads</li>
+          <li>No SIM, no cellular coverage and no subscription required</li>
+        </ul>
+        <div style="margin-top:24px;">
+          <a href="trackers.html#drone" class="btn btn-primary">Drone Tracking Detail
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="scene-tile" style="aspect-ratio: 4/3;">
+          <div class="scene scene-mountain">
+            <svg viewBox="0 0 100 100" fill="none" stroke="var(--signal)" stroke-width="2" stroke-linecap="round">
+              <circle cx="30" cy="26" r="5"/><circle cx="62" cy="26" r="5"/>
+              <circle cx="30" cy="50" r="5"/><circle cx="62" cy="50" r="5"/>
+              <rect x="40" y="34" width="12" height="10" rx="2"/>
+              <path d="M33 30l6 5M59 30l-6 5M33 46l6-4M59 46l-6-4"/>
+              <circle cx="46" cy="39" r="1.8" fill="var(--signal)"/>
+              <path d="M46 46v10" stroke-dasharray="2 3"/>
+              <path d="M10 84 L30 66 L48 78 L66 60 L90 80" opacity=".45"/>
+              <circle cx="18" cy="76" r="2.6" fill="var(--signal)"/>
+              <circle cx="80" cy="72" r="2.6" fill="var(--signal)"/>
+              <line x1="46" y1="56" x2="18" y2="76" stroke-dasharray="2 3" opacity=".7"/>
+              <line x1="46" y1="56" x2="80" y2="72" stroke-dasharray="2 3" opacity=".7"/>
+            </svg>
+          </div>
+          <div class="label"><strong>UAV on the Mesh</strong><span>Relayed to ground, link or no link</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="marine">
   <div class="container">
     <div class="two-col">
       <div class="reveal">
@@ -251,7 +296,7 @@
 </section>
 
 <!-- Citizen Preparedness -->
-<section class="section section-alt" id="preparedness">
+<section class="section" id="preparedness">
   <div class="container">
     <div class="two-col">
       <div class="reveal">
