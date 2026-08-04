@@ -45,12 +45,12 @@
   // char-code parts and painted into <canvas> — bots that only scrape HTML
   // see nothing scannable. Click still launches mailto: / tel: handlers.
   function buildContacts() {
-    // 'suppliesindia' + '@' + 'gmail' + '.' + 'com'
-    const e1 = ["s","u","p","p","l","i","e","s","i","n","d","i","a"].join("");
+    // 'sales' + '@' + 'meshtastic' + '.' + 'in'
+    const e1 = ["s","a","l","e","s"].join("");
     const e2 = String.fromCharCode(64);
-    const e3 = ["g","m","a","i","l"].join("");
+    const e3 = ["m","e","s","h","t","a","s","t","i","c"].join("");
     const e4 = String.fromCharCode(46);
-    const e5 = ["c","o","m"].join("");
+    const e5 = ["i","n"].join("");
     const email = e1 + e2 + e3 + e4 + e5;
 
     // Phone: +91 96675 59379

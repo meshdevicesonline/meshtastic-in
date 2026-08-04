@@ -44,7 +44,7 @@ Wix doesn't support multi-file static hosting cleanly — but you can paste the 
 ## Customising
 
 - **Colours**: edit the `:root` CSS variables at the top of `assets/css/styles.css` — `--signal` (mesh green) and `--amber` (defence accent) drive the whole palette.
-- **Phone / email / address**: search & replace in HTML files (currently `suppliesindia@gmail.com`, `+91 96675 59379`, Greater Noida address).
+- **Phone / email / address**: search & replace in HTML files (email and phone are assembled at runtime in `assets/js/main.js` — edit `buildContacts()`; currently `sales@meshtastic.in`, `+91 96675 59379`, Greater Noida address).
 - **Product prices**: edit the `<div class="product-price">` blocks in `index.html` and `products.html`.
 - **Replace placeholder SVG visuals** in `products.html` with real product photographs in `assets/img/`.
 
