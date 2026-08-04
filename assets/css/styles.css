@@ -1166,3 +1166,21 @@ section:not(.section-dark):not(.hero):not(.page-hero) .badge {
 }
 /* Nothing should ever scroll the page sideways */
 html, body { overflow-x: clip; }
+
+/* Case-card meta figures are navy by default, which disappears on the dark
+   kit cards used on the defence page. */
+.section-dark .case-meta { border-top-color: var(--line); }
+.section-dark .case-meta div { color: #b8c4d6; }
+.section-dark .case-meta div strong { color: var(--white); }
+.section-dark .case-body p { color: #b8c4d6; }
+
+/* Five-variant comparison table: fix the layout so the base 40% row-header
+   width does not starve the data columns. */
+.spec-table.cols-5 { table-layout: fixed; }
+/* With table-layout:fixed the first row sets the columns, so every thead cell
+   needs an explicit width — otherwise the base 40% rule starves the rest. */
+.spec-table.cols-5 thead th { width: 16.2%; }
+.spec-table.cols-5 thead th:first-child { width: 19%; }
+.spec-table.cols-5 tbody th { width: 19%; }
+.spec-table.cols-5 th, .spec-table.cols-5 td { padding: 12px 14px; font-size: 0.88rem; }
+@media (max-width: 900px) { .spec-table.cols-5 { min-width: 760px; } }
