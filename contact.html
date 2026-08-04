@@ -56,8 +56,115 @@
 <section class="section">
   <div class="container">
     <div class="section-head center reveal">
+      <h2>Send us an enquiry</h2>
+      <p class="lead">Fill this in and it reaches our sales desk directly. We reply within one working day. For defence and paramilitary enquiries, please write from a verifiable official address or attach a service letter — the defence catalogue is restricted to qualified buyers.</p>
+    </div>
+
+    <form id="enquiry-form" class="reveal" style="max-width: 820px; margin: 0 auto;">
+      <!-- Web3Forms delivers this to sales@meshtastic.in. The access key is a
+           public identifier by design — it is safe in client-side HTML. -->
+      <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY" />
+      <input type="hidden" name="subject" value="New enquiry from meshtastic.in" />
+      <input type="hidden" name="from_name" value="Meshtastic India website" />
+      <!-- Honeypot: bots fill this, humans never see it -->
+      <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" />
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="f-name">Your name <span aria-hidden="true">*</span></label>
+          <input id="f-name" name="name" type="text" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="f-org">Organisation / unit</label>
+          <input id="f-org" name="organisation" type="text" autocomplete="organization" />
+        </div>
+        <div class="field">
+          <label for="f-email">Email <span aria-hidden="true">*</span></label>
+          <input id="f-email" name="email" type="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="f-phone">Phone</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91" />
+        </div>
+
+        <div class="field">
+          <label for="f-usecase">Use case</label>
+          <select id="f-usecase" name="use_case">
+            <option value="">Please choose…</option>
+            <option>Defence / paramilitary</option>
+            <option>Government / police</option>
+            <option>Disaster response / NGO</option>
+            <option>Search &amp; rescue</option>
+            <option>Drone / UAV tracking</option>
+            <option>Estate, campus or industrial</option>
+            <option>Marine / riverine</option>
+            <option>Expedition / outdoor</option>
+            <option>Maker / developer</option>
+            <option>Operator training course</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-qty">Approximate quantity</label>
+          <select id="f-qty" name="quantity">
+            <option value="">Please choose…</option>
+            <option>1–4 nodes</option>
+            <option>5–10 nodes</option>
+            <option>11–30 nodes</option>
+            <option>31–100 nodes</option>
+            <option>More than 100</option>
+            <option>Training course only</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="f-terrain">Terrain</label>
+          <input id="f-terrain" name="terrain" type="text" placeholder="Hill, desert, coast, urban, jungle, high-altitude…" />
+        </div>
+        <div class="field">
+          <label for="f-timeline">Timeline</label>
+          <input id="f-timeline" name="timeline" type="text" placeholder="When would you want to deploy?" />
+        </div>
+
+        <div class="field full">
+          <label for="f-message">What do you need to be able to do? <span aria-hidden="true">*</span></label>
+          <textarea id="f-message" name="message" required placeholder="Team size, existing radios, ATAK requirements, special mounts, licensed frequency band if you hold one — whatever you can share."></textarea>
+        </div>
+
+        <div class="field full" style="display:flex; gap:10px; align-items:flex-start;">
+          <input id="f-consent" name="consent" type="checkbox" required
+                 style="width:auto; margin-top:5px; flex:0 0 auto;" />
+          <label for="f-consent" style="font-weight:400; font-size:0.9rem; color:var(--steel); margin:0;">
+            I agree that Meshtastic India may use these details to respond to my enquiry. <span aria-hidden="true">*</span>
+          </label>
+        </div>
+      </div>
+
+      <div style="margin-top:24px; display:flex; gap:14px; align-items:center; flex-wrap:wrap;">
+        <button type="submit" class="btn btn-primary">Send Enquiry
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <span id="form-status" role="status" aria-live="polite" style="font-size:0.92rem; color:var(--steel);"></span>
+      </div>
+
+      <div class="form-success" id="form-success">
+        Thank you — your enquiry has reached our sales desk. We reply within one working day.
+      </div>
+      <div class="form-error" id="form-error">
+        That didn't send. Please email us directly at
+        <span class="contact-render" data-kind="email" role="link">our sales address</span>
+        and we'll pick it up straight away.
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head center reveal">
       <h2>Reach us directly</h2>
-      <p class="lead">Fastest replies are by email. For defence and paramilitary enquiries please write from a verifiable address or include a service letter — we restrict our defence catalogue to qualified buyers.</p>
+      <p class="lead">Prefer to write yourself, or need to attach a service letter or tender document? Use these.</p>
     </div>
 
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; max-width: 920px; margin: 48px auto 0;">

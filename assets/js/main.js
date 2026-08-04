@@ -121,10 +121,69 @@
     });
   }
 
+  // Exposed so late-appearing contact spans (e.g. the form's error panel)
+  // can be painted on demand.
+  window.__renderContacts = paintAllContacts;
+
   // Wait for fonts so canvas measures correctly
   if (document.fonts && document.fonts.ready) {
     document.fonts.ready.then(paintAllContacts);
   } else {
     window.addEventListener("load", paintAllContacts);
   }
+})();
+
+// ===== Enquiry form (Web3Forms) =====
+(function () {
+  const form = document.getElementById("enquiry-form");
+  if (!form) return;
+
+  const statusEl = document.getElementById("form-status");
+  const okEl = document.getElementById("form-success");
+  const errEl = document.getElementById("form-error");
+  const submit = form.querySelector('button[type="submit"]');
+
+  form.addEventListener("submit", async function (ev) {
+    ev.preventDefault();
+    okEl.classList.remove("show");
+    errEl.classList.remove("show");
+
+    const key = form.querySelector('input[name="access_key"]').value;
+    if (!key || key === "WEB3FORMS_ACCESS_KEY") {
+      statusEl.textContent = "";
+      errEl.classList.add("show");
+      return;
+    }
+
+    submit.disabled = true;
+    statusEl.textContent = "Sending…";
+
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      });
+      const data = await res.json().catch(function () { return {}; });
+
+      if (res.ok && data.success) {
+        form.reset();
+        statusEl.textContent = "";
+        okEl.classList.add("show");
+        okEl.scrollIntoView({ behavior: "smooth", block: "center" });
+      } else {
+        throw new Error(data.message || "submit failed");
+      }
+    } catch (e) {
+      statusEl.textContent = "";
+      errEl.classList.add("show");
+      // repaint the fallback address inside the error panel
+      document.querySelectorAll("#form-error .contact-render").forEach(function (el) {
+        el.classList.remove("contact-render-ready");
+      });
+      if (window.__renderContacts) window.__renderContacts();
+    } finally {
+      submit.disabled = false;
+    }
+  });
 })();

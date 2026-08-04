@@ -1191,3 +1191,22 @@ html, body { overflow-x: clip; }
 .offer-card { height: auto; }
 .reveal > .offer-card:only-child { height: 100%; }
 .reveal > .offer-card:not(:only-child) .btn { margin-top: 16px; }
+
+/* ===== Enquiry form ===== */
+/* Honeypot — off-screen rather than display:none, which some bots skip */
+.hp-field {
+  position: absolute !important;
+  left: -9999px; width: 1px; height: 1px;
+  opacity: 0; pointer-events: none;
+}
+.form-error {
+  display: none; margin-top: 20px;
+  padding: 14px 18px;
+  background: #fdeaea; color: #8a1c1c;
+  border: 1px solid #f2c2c2; border-radius: 10px;
+  font-size: 0.95rem;
+}
+.form-error.show { display: block; }
+.form-error .contact-render { color: #8a1c1c; font-weight: 600; }
+button.btn[disabled] { opacity: 0.6; cursor: progress; transform: none; }
+.field input[type="checkbox"] { width: auto; }
