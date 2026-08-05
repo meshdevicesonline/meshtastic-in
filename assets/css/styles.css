@@ -1210,3 +1210,32 @@ html, body { overflow-x: clip; }
 .form-error .contact-render { color: #8a1c1c; font-weight: 600; }
 button.btn[disabled] { opacity: 0.6; cursor: progress; transform: none; }
 .field input[type="checkbox"] { width: auto; }
+
+/* ===== Policy pages ===== */
+.policy { max-width: 780px; margin: 0 auto; }
+.policy h2 {
+  font-size: 1.32rem; margin-top: 44px; margin-bottom: 12px;
+  padding-top: 22px; border-top: 1px solid var(--line-dark);
+}
+.policy h2:first-of-type { margin-top: 0; padding-top: 0; border-top: none; }
+.policy p, .policy li { color: var(--steel); }
+.policy .product-list { margin: 16px 0 20px; }
+.policy mark {
+  background: rgba(255,157,46,0.22); color: var(--navy);
+  padding: 1px 6px; border-radius: 4px; font-weight: 600;
+}
+.policy-updated {
+  margin-top: 44px; padding-top: 20px;
+  border-top: 1px solid var(--line-dark);
+  font-size: 0.86rem; color: var(--steel-light);
+}
+
+/* Statutory links row above the copyright line */
+.footer-legal {
+  display: flex; flex-wrap: wrap; gap: 8px 22px;
+  padding-top: 22px; margin-bottom: 4px;
+  border-top: 1px solid var(--line);
+}
+.footer-legal a { color: #b8c4d6; font-size: 0.86rem; }
+.footer-legal a:hover { color: var(--signal); }
+.footer-bottom { border-top: none; padding-top: 12px; }
