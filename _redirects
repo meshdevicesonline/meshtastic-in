@@ -1,7 +1,7 @@
 # Cloudflare Pages redirects
 
 # Friendly short URLs
-# /shop is a real page now — do not add a redirect for it
+# /shop is a real page now - do not add a redirect for it
 /home              /                     301
 /store             /shop.html            301
 /military          /defense.html         301
