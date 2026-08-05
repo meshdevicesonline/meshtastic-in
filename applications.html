@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Applications | Meshtastic India</title>
-  <meta name="description" content="Civilian use cases for Meshtastic mesh radio in India — search &amp; rescue, disaster response, expeditions, estate &amp; campus security, drone and UAV tracking, marine, citizen preparedness." />
+  <title>Use Cases | Meshtastic India</title>
+  <meta name="description" content="Off-grid mesh radio for trekking, paragliding, dog and pet tracking, school groups, golf courses, farms, festivals, wildlife patrols and disaster response. No SIM, no network, no subscription." />
   <meta name="theme-color" content="#07101e" />
   <link rel="canonical" href="https://www.meshtastic.in/applications.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%232ee6a6'/%3E%3Cstop offset='1' stop-color='%230a8a5e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='7' fill='url(%23g)'/%3E%3Ccircle cx='8' cy='10' r='2.2' fill='white'/%3E%3Ccircle cx='24' cy='10' r='2.2' fill='white'/%3E%3Ccircle cx='16' cy='22' r='2.2' fill='white'/%3E%3Cpath d='M8 10 L24 10 L16 22 Z' stroke='white' stroke-width='1.4' fill='none' opacity='.85'/%3E%3C/svg%3E" />
+  <meta name="keywords" content="trekking communication India, paragliding tracker, dog tracker India, pet GPS tracker no SIM, school trip tracker, golf course communication, farm estate radio, festival marshal radio, off grid walkie talkie India" />
 </head>
 <body>
 
@@ -31,13 +32,21 @@
     </button>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
       <li><a href="products.html">Products</a></li>
+      <li><a href="applications.html">Use Cases</a></li>
       <li><a href="trackers.html">Trackers</a></li>
-      <li><a href="atak.html">ATAK</a></li>
-      <li><a href="defense.html">Defence</a></li>
-      <li><a href="applications.html">Applications</a></li>
-      <li><a href="projects.html">Projects</a></li>
+      <li class="has-drop">
+        <button type="button" class="drop-toggle" aria-expanded="false">Defence
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <ul class="drop-menu">
+          <li><a href="defense.html">Defence Solutions</a></li>
+          <li><a href="atak.html">ATAK &amp; Secure EUD</a></li>
+          <li><a href="atak.html#training">Operator Training</a></li>
+          <li><a href="projects.html">Deployments</a></li>
+        </ul>
+      </li>
+      <li><a href="about.html">About</a></li>
       <li><a href="shop.html" class="nav-shop">Shop</a></li>
       <li><a href="contact.html" class="nav-cta">Contact</a></li>
     </ul>
@@ -46,349 +55,321 @@
 
 <main>
 
-<section class="page-hero">
-  <div class="container">
-    <span class="eyebrow">Applications</span>
-    <h1>Wherever cellular ends, the mesh begins.</h1>
-    <p>Meshtastic is content-agnostic — it just delivers your messages, positions and short data packets between palm-sized radios. Here's where customers in India are using it today.</p>
+<section class="hero hero-photo">
+  <div class="hero-media" aria-hidden="true">
+    <img src="assets/img/trekkers-canyon.jpg" alt="" fetchpriority="high" />
   </div>
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Use Cases</span>
+      <h1>Where the signal runs out, <span class="gradient-text">this keeps working</span>.</h1>
+      <p class="lead">Trekking, paragliding, a dog that ranges too far, a school group on a trip,
+      a golf course, a plantation, a festival. Anywhere a group is spread across ground with no
+      mobile coverage and still needs to know where each other are.</p>
+      <div class="hero-ctas">
+        <a href="shop.html" class="btn btn-primary">Shop Trackers
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#trekking" class="btn btn-ghost">See Use Cases</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>No SIM</strong><span>NO NETWORK NEEDED</span></div>
+        <div class="stat"><strong>No Fees</strong><span>NOTHING MONTHLY</span></div>
+        <div class="stat"><strong>10+ km</strong><span>BETWEEN NODES</span></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="photo-stack">
+        <figure class="ps-main">
+          <img src="assets/img/trek-solar-backpack.jpg" alt="Mesh node and solar panel on a backpack at a hilltop" loading="eager" />
+        </figure>
+        <figure class="ps-inset">
+          <img src="assets/img/dog-collar-tracker.jpg" alt="Tracker node on a dog collar" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+  </div>
+  <span class="hero-credit">Civil use &middot; Meshtastic India</span>
 </section>
 
-<!-- Search & Rescue -->
-<section class="section" id="sar">
+<section class="section" id="trekking">
   <div class="container">
     <div class="two-col">
       <div class="reveal">
-        <span class="eyebrow">Search &amp; Rescue</span>
-        <h2>Maintain contact in canyons, jungle and rubble.</h2>
-        <p>Cellular dies in dense forest. Walkie-talkies fade across ridges. SAR teams in the Western Ghats, the Aravallis and the Himalayas use Meshtastic mesh to maintain line-of-position with every pair of searchers — sweeps stay coordinated, found-casualty pings reach base immediately, and team leads see the entire grid on one map.</p>
+        <span class="eyebrow">Trekking &amp; Mountaineering</span>
+        <h2>Keep the group together where there is no signal.</h2>
+        <p>Above the last village there is no network, and a group strung out over a ridge loses contact within minutes. Every trekker carries a node; everyone sees everyone on one map. The slowest walker, the one who stopped for a photograph, the pair who took the wrong fork — all visible, without anyone shouting down a valley.</p>
         <ul class="product-list">
-          <li>Each searcher carries a Rugged or Trooper node</li>
-          <li>Position auto-broadcast every 60 s — searchers see each other</li>
-          <li>"Casualty found" template message + GPS pin in one button</li>
-          <li>Solar repeater on a hilltop extends mesh across a search grid</li>
-          <li>Works in -10 to +50°C; IP65/IP67 sealed</li>
+          <li>Position of every member, updated automatically</li>
+          <li>Text between individuals or the whole group</li>
+          <li>Works at altitude, in cold, and in rain</li>
+          <li>A hilltop repeater covers a whole valley</li>
+          <li>No SIM, no roaming, no subscription</li>
         </ul>
       </div>
       <div class="reveal">
-        <div class="scene-tile" style="aspect-ratio: 4/3;">
-          <div class="scene scene-forest">
-            <svg viewBox="0 0 100 100" fill="none" stroke="var(--signal)" stroke-width="2" stroke-linecap="round">
-              <!-- Trees -->
-              <path d="M16 70 L12 60 L20 60 L16 50 L24 50 L16 40 L24 40 L16 30 L26 30 L18 22"/>
-              <line x1="16" y1="22" x2="16" y2="80"/>
-              <path d="M82 70 L78 60 L86 60 L82 50 L90 50 L82 40 L90 40 L82 30"/>
-              <line x1="82" y1="30" x2="82" y2="80"/>
-              <!-- Searchers as nodes -->
-              <circle cx="36" cy="58" r="3" fill="var(--signal)"/>
-              <circle cx="56" cy="50" r="3" fill="var(--signal)"/>
-              <circle cx="50" cy="74" r="3" fill="var(--signal)"/>
-              <line x1="36" y1="58" x2="56" y2="50" stroke-dasharray="2 3" opacity=".7"/>
-              <line x1="56" y1="50" x2="50" y2="74" stroke-dasharray="2 3" opacity=".7"/>
-              <line x1="36" y1="58" x2="50" y2="74" stroke-dasharray="2 3" opacity=".7"/>
-              <line x1="6" y1="80" x2="94" y2="80" opacity=".4"/>
-            </svg>
-          </div>
-          <div class="label"><strong>Forest SAR Sweep</strong><span>Three searchers + base, tree cover</span></div>
-        </div>
+        <figure class="photo-frame">
+          <img src="assets/img/trekkers-canyon.jpg" alt="Three trekkers with backpacks walking a canyon trail" loading="lazy" />
+          <figcaption>Group cohesion without line of sight or a mobile network.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Disaster Response -->
+<section class="section section-alt" id="paragliding">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Paragliding &amp; Paramotor</span>
+        <h2>Retrieve is the hard part. This makes it easy.</h2>
+        <p>Flying is straightforward. Finding where everyone landed is not. Pilots scatter across kilometres of country, phones have no signal in the fields they land in, and the retrieve vehicle spends the afternoon guessing. A node in the harness puts every pilot on the driver's map, in the air and on the ground.</p>
+        <ul class="product-list">
+          <li>Live position through the flight and after landing</li>
+          <li>Retrieve driver sees the whole wing on one screen</li>
+          <li>Landed-safe message on a single button</li>
+          <li>Light enough to fly with, sealed against weather</li>
+          <li>Works over the terrain that kills mobile coverage</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <figure class="photo-frame">
+          <img src="assets/img/paramotor-pilot.jpg" alt="Powered paraglider pilot in flight over open country" loading="lazy" />
+          <figcaption>From launch to landing to retrieve, on one map.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pets">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Dog &amp; Pet Tracking</span>
+        <h2>For dogs that range further than a Bluetooth tag.</h2>
+        <p>Bluetooth trackers work across a room. Cellular trackers need a signal and a monthly plan, and stop exactly where you need them — forest, hills, farmland. A collar node reports over the mesh at ranges measured in kilometres, and keeps reporting whether or not there is a tower anywhere nearby.</p>
+        <ul class="product-list">
+          <li>Kilometre-scale range, not room-scale</li>
+          <li>No SIM and no monthly subscription</li>
+          <li>Works in forest, farmland and hills</li>
+          <li>Light enough for a working collar</li>
+          <li>Position on your phone, live</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <figure class="photo-frame">
+          <img src="assets/img/dog-collar-tracker.jpg" alt="Tracker node mounted on a dog's collar" loading="lazy" />
+          <figcaption>Collar-mounted node — range that matches how far a dog actually goes.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="schools">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Schools &amp; Youth Groups</span>
+        <h2>Know where every child is on a trip.</h2>
+        <p>A school trip to a fort, a forest or a hill station puts thirty children somewhere with poor signal and several adults trying to count heads. A tracker in each bag puts the whole group on the teacher's tablet. It is not a phone, it cannot be used as one, and there is nothing on it a child can be distracted by.</p>
+        <ul class="product-list">
+          <li>Whole group visible on one screen</li>
+          <li>Not a phone — nothing to distract or misuse</li>
+          <li>Alert button a child can press</li>
+          <li>Works on buses, in forts, in forest, underground</li>
+          <li>No SIM, so no call or data charges per child</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <figure class="photo-frame">
+          <img src="assets/img/trekkers-handheld.jpg" alt="Two walkers on a hillside beside a handheld mesh node" loading="lazy" />
+          <figcaption>One screen, whole group, no mobile network needed.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="golf">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Golf Courses &amp; Estates</span>
+        <h2>Marshals, greenkeepers and carts on one channel.</h2>
+        <p>A course covers a hundred acres with poor signal in half of it. Marshals, greenkeeping crews, buggies and the clubhouse all need to reach each other without shouting into a handheld that fades behind the treeline. A few nodes and one relay on the clubhouse roof covers the property.</p>
+        <ul class="product-list">
+          <li>Whole property covered by one rooftop relay</li>
+          <li>Marshals, greens crew and clubhouse on one channel</li>
+          <li>Cart and equipment position on a map</li>
+          <li>Medical or incident alert from anywhere on the course</li>
+          <li>No recurring network cost</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <figure class="photo-frame">
+          <img src="assets/img/home-solar-relay.jpg" alt="Solar-powered relay node with antenna mounted on a pole" loading="lazy" />
+          <figcaption>One solar relay on a high point covers an entire property.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="farms">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Farms, Plantations &amp; Large Estates</span>
+        <h2>Coordination across land that has no coverage.</h2>
+        <p>Tea and coffee estates, orchards, large farms and plantations run over ground where mobile coverage is patchy at best. Supervisors, tractor drivers, irrigation crews and security all need to reach each other. A mesh runs on solar and needs no operator once installed.</p>
+        <ul class="product-list">
+          <li>Covers property that has no reliable mobile signal</li>
+          <li>Solar relays run unattended for years</li>
+          <li>Text and position for supervisors and crews</li>
+          <li>Vehicle and equipment tracking across the estate</li>
+          <li>One-off cost, no per-user monthly billing</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <figure class="photo-frame">
+          <img src="assets/img/trek-solar-backpack.jpg" alt="Solar panel charging a mesh node in the field" loading="lazy" />
+          <figcaption>Solar power means a relay you install once and forget.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="events">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Events, Festivals &amp; Melas</span>
+        <h2>When the crowd kills the network.</h2>
+        <p>Cell networks collapse under crowd load exactly when marshals, medical teams and security need to coordinate. It happens at every mela, marathon and music festival. A mesh built for the event carries its own capacity and does not care how many phones are around it.</p>
+        <ul class="product-list">
+          <li>Unaffected by cellular congestion</li>
+          <li>Marshals, medical and security on one channel</li>
+          <li>Position of every marshal on the control map</li>
+          <li>Deployed the morning of the event, recovered after</li>
+          <li>Rental and buy-back arrangements available</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <figure class="photo-frame">
+          <img src="assets/img/handheld-pair.jpg" alt="Two rugged handheld mesh nodes with antennas" loading="lazy" />
+          <figcaption>Carries its own capacity — crowd load does not touch it.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="wildlife">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Wildlife, Forest &amp; Anti-Poaching</span>
+        <h2>Patrols that stay in contact under canopy.</h2>
+        <p>Forest departments and conservation teams work where there is no signal and often no road. Patrol teams, watchtowers and range offices need to stay in contact, and a sighting or an incident needs to reach someone who can act on it. Mesh relays on high ground link the whole beat.</p>
+        <ul class="product-list">
+          <li>Works under canopy and in deep valleys</li>
+          <li>Patrol position visible at the range office</li>
+          <li>Incident and sighting reports with a grid reference</li>
+          <li>Solar relays on watchtowers and ridges</li>
+          <li>Silent — no transmission anyone nearby can hear</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <figure class="photo-frame">
+          <img src="assets/img/dog-trail-node.jpg" alt="Handheld mesh node carried on a forest trail" loading="lazy" />
+          <figcaption>Patrol contact where there is no network and no road.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="motoring">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Motorcycle Tours &amp; Off-Road</span>
+        <h2>Convoy contact without shouting into a helmet.</h2>
+        <p>A group riding through hills or desert spreads out over kilometres. Intercoms reach the bike behind. Phones have no signal. A node on the bike keeps the whole group on one map, so a puncture at the back is known at the front before anyone has to turn around.</p>
+        <ul class="product-list">
+          <li>Whole convoy on one map, however spread out</li>
+          <li>Breakdown or stop known immediately</li>
+          <li>Handlebar and top-box mounting</li>
+          <li>Runs off the bike or on internal cell</li>
+          <li>Works in desert, hills and forest alike</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <figure class="photo-frame">
+          <img src="assets/img/motorcycle-node.jpg" alt="Mesh node with antenna mounted on a motorcycle" loading="lazy" />
+          <figcaption>Handlebar or rack mounted, powered from the bike.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section section-alt" id="disaster">
   <div class="container">
     <div class="two-col">
       <div class="reveal">
-        <div class="scene-tile" style="aspect-ratio: 4/3;">
-          <div class="scene scene-disaster">
-            <svg viewBox="0 0 100 100" fill="none" stroke="var(--signal)" stroke-width="2" stroke-linecap="round">
-              <!-- Damaged building outline -->
-              <path d="M10 80 L10 50 L30 50 L30 30 L50 30 L50 60 L70 60 L70 40 L88 40 L88 80 Z" opacity=".5"/>
-              <line x1="6" y1="80" x2="94" y2="80" opacity=".4"/>
-              <!-- Mesh nodes scattered -->
-              <circle cx="20" cy="64" r="3" fill="var(--signal)"/>
-              <circle cx="42" cy="44" r="3" fill="var(--signal)"/>
-              <circle cx="62" cy="50" r="3" fill="var(--signal)"/>
-              <circle cx="80" cy="60" r="3" fill="var(--signal)"/>
-              <line x1="20" y1="64" x2="42" y2="44" stroke-dasharray="2 3" opacity=".7"/>
-              <line x1="42" y1="44" x2="62" y2="50" stroke-dasharray="2 3" opacity=".7"/>
-              <line x1="62" y1="50" x2="80" y2="60" stroke-dasharray="2 3" opacity=".7"/>
-              <!-- Antenna mast -->
-              <line x1="50" y1="20" x2="50" y2="6"/>
-              <path d="M44 8 L50 4 L56 8"/>
-            </svg>
-          </div>
-          <div class="label"><strong>Urban Disaster Mesh</strong><span>Towers down, mesh stays up</span></div>
-        </div>
+        <span class="eyebrow">Disaster Response &amp; Preparedness</span>
+        <h2>The network you have when the network is gone.</h2>
+        <p>Cyclones, floods and earthquakes take out towers and power in the first hour. Relief teams, volunteers and residents still need to coordinate. A mesh runs on internal cells and solar for days, and a kit fits in one transit case that can be handed out at a relief camp.</p>
+        <ul class="product-list">
+          <li>Runs when towers and mains power are down</li>
+          <li>Whole kit in one case, issued in minutes</li>
+          <li>Days of operation on internal cells</li>
+          <li>Used by volunteer groups and RWAs, not only agencies</li>
+          <li>Nothing to configure in the field</li>
+        </ul>
       </div>
       <div class="reveal">
-        <span class="eyebrow">Disaster Response</span>
-        <h2>Stand up an instant comms grid in hours.</h2>
-        <p>When cyclones, floods, earthquakes or industrial accidents take out cellular and power, NDRF, SDRF, Civil Defence and NGO teams use Meshtastic to keep coordinating. Drop a mast gateway at a relief camp, hand out 20 rugged nodes to volunteers, and you have a city-block-scale comms grid that runs for days on internal cells.</p>
-        <ul class="product-list">
-          <li>Deployment kit fits in a single transit case</li>
-          <li>Mast gateway runs on solar — no infrastructure needed</li>
-          <li>Optional MQTT bridge to district control room over satcom</li>
-          <li>Volunteer nodes pre-keyed before issue, tracked on a single map</li>
-          <li>Ration / casualty / shelter status messages from one tap</li>
-        </ul>
+        <figure class="photo-frame">
+          <img src="assets/img/mesh-explainer.jpg" alt="Diagram of how a mesh network relays messages between nodes" loading="lazy" />
+          <figcaption>Every device relays for the next — no tower, no single point of failure.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Expedition / Trekking -->
-<section class="section" id="expedition">
-  <div class="container">
-    <div class="two-col">
-      <div class="reveal">
-        <span class="eyebrow">Expedition &amp; Trekking</span>
-        <h2>Keep the trekking party in touch — without satellite fees.</h2>
-        <p>From Roopkund to the Markha Valley, from Hampta Pass to the Andamans — adventure outfitters and personal expedition teams use Meshtastic to coordinate without burning a satellite-phone subscription. Each climber, kayaker or rider carries a node; the lead and sweep always know where everyone is.</p>
-        <ul class="product-list">
-          <li>10 km+ line-of-sight links across ridges and valleys</li>
-          <li>30+ hour battery on a single charge — recharge from power-bank</li>
-          <li>Rugged Cased device weighs 180 g; fits in any waist pouch</li>
-          <li>"Check in OK" / "Need help" / "Position" — three-button operation</li>
-          <li>Phone-free — works even if your handset is dead</li>
-        </ul>
-      </div>
-      <div class="reveal">
-        <div class="scene-tile" style="aspect-ratio: 4/3;">
-          <div class="scene scene-mountain">
-            <svg viewBox="0 0 100 100" fill="none" stroke="white" stroke-width="2" stroke-linecap="round">
-              <!-- Mountain ridges -->
-              <path d="M0 80 L20 50 L40 70 L60 30 L80 60 L100 40" opacity=".5"/>
-              <path d="M0 90 L25 65 L50 80 L75 45 L100 70" opacity=".4"/>
-              <!-- Trekkers -->
-              <circle cx="22" cy="46" r="3" fill="white"/>
-              <circle cx="58" cy="26" r="3" fill="white"/>
-              <circle cx="82" cy="56" r="3" fill="white"/>
-              <line x1="22" y1="46" x2="58" y2="26" stroke-dasharray="2 3" opacity=".7"/>
-              <line x1="58" y1="26" x2="82" y2="56" stroke-dasharray="2 3" opacity=".7"/>
-              <line x1="6" y1="92" x2="94" y2="92" opacity=".4"/>
-            </svg>
-          </div>
-          <div class="label"><strong>Himalayan Trek Net</strong><span>Lead, mid, sweep across ridges</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Estate & Campus -->
-<section class="section section-alt" id="estate">
-  <div class="container">
-    <div class="two-col">
-      <div class="reveal">
-        <div class="photo-tile">
-          <img src="assets/img/rooftop-relay-node.jpg" class="op-upper" alt="Mesh node with a high-gain whip antenna set up on a rooftop parapet overlooking a campus road and buildings, powered from a portable battery pack" loading="lazy" width="1125" height="1500" />
-          <span class="tag">Campus Relay</span>
-          <div class="label"><strong>Campus Perimeter Mesh</strong><span>One elevated relay covers guards, gates and the control room</span></div>
-        </div>
-      </div>
-      <div class="reveal">
-        <span class="eyebrow">Estate, Campus &amp; Industrial</span>
-        <h2>Encrypted radio for guards, engineers &amp; logistics.</h2>
-        <p>Factories, mining sites, large farms, university campuses, residential estates — anywhere walkie-talkies are unreliable or unencrypted. Meshtastic gives security and engineering teams a private mesh that doesn't depend on the site's IT or cellular infrastructure.</p>
-        <ul class="product-list">
-          <li>One-time hardware purchase — no recurring airtime fees</li>
-          <li>AES-256 channel keys — guards can't be eavesdropped on a scanner</li>
-          <li>Position tracking for shift verification &amp; emergency response</li>
-          <li>Mast-mounted gateway covers 1–3 km radius typical</li>
-          <li>Asset-tracker nodes attach to vehicles, generators, fire pumps</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Marine -->
-<!-- Drone / UAV -->
-<section class="section" id="drone">
-  <div class="container">
-    <div class="two-col">
-      <div class="reveal">
-        <span class="eyebrow">Drone &amp; UAV Tracking</span>
-        <h2>Know where the airframe is, even when the link is gone.</h2>
-        <p>Survey flights, powerline and pipeline inspection, crop work, SAR spotting, forestry — the same failure keeps recurring: the control link drops, and with it every idea of where the aircraft is. A tracker on the airframe reports on its own radio through the mesh, independent of the flight link, and keeps beaconing after a forced landing so the aircraft can actually be recovered.</p>
-        <ul class="product-list">
-          <li>Position relayed hop by hop — works beyond the control link's range</li>
-          <li>Keeps reporting after a flyaway, a link loss or a hard landing</li>
-          <li>Whole flight of aircraft on one map, alongside ground teams</li>
-          <li>Compact and light enough for multirotor and fixed-wing payloads</li>
-          <li>No SIM, no cellular coverage and no subscription required</li>
-        </ul>
-        <div style="margin-top:24px;">
-          <a href="trackers.html#drone" class="btn btn-primary">Drone Tracking Detail
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="reveal">
-        <div class="scene-tile" style="aspect-ratio: 4/3;">
-          <div class="scene scene-mountain">
-            <svg viewBox="0 0 100 100" fill="none" stroke="var(--signal)" stroke-width="2" stroke-linecap="round">
-              <circle cx="30" cy="26" r="5"/><circle cx="62" cy="26" r="5"/>
-              <circle cx="30" cy="50" r="5"/><circle cx="62" cy="50" r="5"/>
-              <rect x="40" y="34" width="12" height="10" rx="2"/>
-              <path d="M33 30l6 5M59 30l-6 5M33 46l6-4M59 46l-6-4"/>
-              <circle cx="46" cy="39" r="1.8" fill="var(--signal)"/>
-              <path d="M46 46v10" stroke-dasharray="2 3"/>
-              <path d="M10 84 L30 66 L48 78 L66 60 L90 80" opacity=".45"/>
-              <circle cx="18" cy="76" r="2.6" fill="var(--signal)"/>
-              <circle cx="80" cy="72" r="2.6" fill="var(--signal)"/>
-              <line x1="46" y1="56" x2="18" y2="76" stroke-dasharray="2 3" opacity=".7"/>
-              <line x1="46" y1="56" x2="80" y2="72" stroke-dasharray="2 3" opacity=".7"/>
-            </svg>
-          </div>
-          <div class="label"><strong>UAV on the Mesh</strong><span>Relayed to ground, link or no link</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-alt" id="marine">
-  <div class="container">
-    <div class="two-col">
-      <div class="reveal">
-        <span class="eyebrow">Marine &amp; Riverine</span>
-        <h2>Track vessels, crew and cargo without VHF licensing.</h2>
-        <p>Fishing flotillas, river-patrol boats, sailing-school groups and coastal NGO teams use Meshtastic to track each other and the shore. LoRa propagates well over water — single-hop ranges of 15–30 km between vessels are common.</p>
-        <ul class="product-list">
-          <li>IP67 Trooper nodes survive sea spray and immersion</li>
-          <li>Magnetic-mount external antenna for fibreglass / metal hulls</li>
-          <li>Position broadcast every 60 s — flotilla stays in formation</li>
-          <li>"Man overboard" beacon mode — last GPS to all vessels in range</li>
-          <li>Shore base station on mast for harbour-wide coverage</li>
-        </ul>
-      </div>
-      <div class="reveal">
-        <div class="scene-tile" style="aspect-ratio: 4/3;">
-          <div class="scene scene-coast">
-            <svg viewBox="0 0 100 100" fill="none" stroke="white" stroke-width="2" stroke-linecap="round">
-              <!-- Sea waves -->
-              <path d="M0 60c10-3 20-3 30 0s20 3 30 0 20-3 30 0 10 3 10 3" opacity=".6"/>
-              <path d="M0 70c10-3 20-3 30 0s20 3 30 0 20-3 30 0 10 3 10 3" opacity=".5"/>
-              <!-- Boats -->
-              <path d="M20 56 L32 56 L28 60 L24 60 Z" fill="white"/>
-              <line x1="26" y1="48" x2="26" y2="56"/>
-              <path d="M26 48 L32 56" opacity=".7"/>
-              <path d="M50 56 L62 56 L58 60 L54 60 Z" fill="white"/>
-              <line x1="56" y1="50" x2="56" y2="56"/>
-              <path d="M80 56 L92 56 L88 60 L84 60 Z" fill="white"/>
-              <line x1="86" y1="48" x2="86" y2="56"/>
-              <!-- mesh links -->
-              <line x1="26" y1="56" x2="56" y2="56" stroke-dasharray="2 3" opacity=".7"/>
-              <line x1="56" y1="56" x2="86" y2="56" stroke-dasharray="2 3" opacity=".7"/>
-              <!-- Shore base -->
-              <line x1="6" y1="80" x2="94" y2="80" opacity=".5"/>
-              <line x1="50" y1="80" x2="50" y2="92"/>
-            </svg>
-          </div>
-          <div class="label"><strong>Coastal Flotilla</strong><span>Three vessels + shore mast</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Citizen Preparedness -->
-<section class="section" id="preparedness">
-  <div class="container">
-    <div class="two-col">
-      <div class="reveal">
-        <div class="scene-tile" style="aspect-ratio: 4/3;">
-          <div class="scene scene-night">
-            <svg viewBox="0 0 100 100" fill="none" stroke="var(--signal)" stroke-width="2" stroke-linecap="round">
-              <!-- Houses -->
-              <path d="M10 70 L20 60 L30 70 L30 80 L10 80 Z" opacity=".5"/>
-              <path d="M40 70 L50 60 L60 70 L60 80 L40 80 Z" opacity=".5"/>
-              <path d="M70 70 L80 60 L90 70 L90 80 L70 80 Z" opacity=".5"/>
-              <line x1="6" y1="84" x2="94" y2="84" opacity=".4"/>
-              <!-- mesh nodes on roofs -->
-              <circle cx="20" cy="60" r="3" fill="var(--signal)"/>
-              <circle cx="50" cy="60" r="3" fill="var(--signal)"/>
-              <circle cx="80" cy="60" r="3" fill="var(--signal)"/>
-              <line x1="20" y1="60" x2="50" y2="60" stroke-dasharray="2 3" opacity=".7"/>
-              <line x1="50" y1="60" x2="80" y2="60" stroke-dasharray="2 3" opacity=".7"/>
-              <!-- Distant antenna mast -->
-              <line x1="50" y1="40" x2="50" y2="20"/>
-              <path d="M44 22 L50 16 L56 22"/>
-            </svg>
-          </div>
-          <div class="label"><strong>RWA / Society Mesh</strong><span>Cyclones, floods, grid failures</span></div>
-        </div>
-      </div>
-      <div class="reveal">
-        <span class="eyebrow">Citizen Preparedness</span>
-        <h2>RWA &amp; community mesh for when the grid goes down.</h2>
-        <p>RWAs in cyclone-prone Andhra and Odisha, housing societies in flood-vulnerable Mumbai and Chennai, and rural panchayats in earthquake-prone Uttarakhand are setting up volunteer-run Meshtastic networks. Once installed, they cost nothing to operate — and they outlast every storm.</p>
-        <ul class="product-list">
-          <li>One node per household / shop in the locality</li>
-          <li>Solar-powered rooftop repeater for whole-society coverage</li>
-          <li>Pre-set messages: "All safe", "Need help", "Medical emergency"</li>
-          <li>Independent of cellular, fibre and grid power</li>
-          <li>Yearly volunteer training included with bulk orders</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Other applications grid -->
 <section class="section section-dark">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">More Use Cases</span>
-      <h2>Other places customers are using Meshtastic.</h2>
+      <span class="eyebrow">Also Used For</span>
+      <h2>Anywhere the signal runs out.</h2>
+      <p class="lead">The pattern is always the same — a group spread across ground with no
+      coverage, who need to know where each other are.</p>
     </div>
-    <div class="app-grid">
-      <div class="app-tile reveal">
-        <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h18M5 7v13a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7"/><path d="M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/></svg></div>
-        <h3>Pilgrimages &amp; Yatras</h3>
-        <p>Volunteer coordination for Kumbh, Char Dham, Sabarimala — mobile networks saturate, mesh keeps working.</p>
-      </div>
-      <div class="app-tile reveal">
-        <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18M3 12h18"/></svg></div>
-        <h3>Wildlife Research</h3>
-        <p>Field-camp mesh in tiger reserves and bird sanctuaries — researcher pairs stay in contact across territories.</p>
-      </div>
-      <div class="app-tile reveal">
-        <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20M6 14h2"/></svg></div>
-        <h3>Logistics / Convoy</h3>
-        <p>Truck columns, rally events and overlanding clubs use vehicle-mounted nodes for column integrity.</p>
-      </div>
-      <div class="app-tile reveal">
-        <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2L4 6v6c0 5 4 9 8 10 4-1 8-5 8-10V6l-8-4z"/></svg></div>
-        <h3>Private Security Details</h3>
-        <p>Static and mobile protection teams use mesh as a low-signature parallel net to existing radios.</p>
-      </div>
-      <div class="app-tile reveal">
-        <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="2" y1="20" x2="22" y2="20"/><path d="M5 20l2-12h10l2 12"/><path d="M9 8V4h6v4"/></svg></div>
-        <h3>Construction Sites</h3>
-        <p>Site engineers, supervisors and crane operators with private mesh — no licence, no monthly fee.</p>
-      </div>
-      <div class="app-tile reveal">
-        <div class="feature-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M2 12h4M18 12h4M12 2v4M12 18v4"/></svg></div>
-        <h3>IoT &amp; Sensor Networks</h3>
-        <p>Weather stations, water-level sensors, soil-moisture probes — broadcast their data over the same mesh.</p>
-      </div>
+    <div class="feature-grid">
+      <div class="feature reveal"><h3>Caving &amp; Canyoning</h3><p>Surface party and underground team linked through a relay at the entrance.</p></div>
+      <div class="feature reveal"><h3>Construction &amp; Mining</h3><p>Site coordination across large or below-grade works with no reliable signal.</p></div>
+      <div class="feature reveal"><h3>Elderly &amp; Vulnerable</h3><p>A single-button check-in for someone who walks alone and will not carry a phone.</p></div>
+      <div class="feature reveal"><h3>River &amp; Coastal</h3><p>Small boats, rafting groups and fishing crews within relay range of shore.</p></div>
+      <div class="feature reveal"><h3>Marathons &amp; Rallies</h3><p>Marshals along a route that runs well past the edge of coverage.</p></div>
+      <div class="feature reveal"><h3>Scouts &amp; NCC Camps</h3><p>Camp staff and group leaders across a site, with position on one screen.</p></div>
     </div>
   </div>
 </section>
 
 <div class="cta-banner">
   <div>
-    <h2>Got a use case we haven't listed?</h2>
-    <p>Tell us what you're trying to do — terrain, team size, message volume, what failure looks like — and we'll come back with a configuration that fits.</p>
+    <h2>Not sure which kit fits?</h2>
+    <p>Tell us the ground, the group size and how far apart people get. We will come back with
+    what you need and what it costs — usually the same working day.</p>
   </div>
   <div class="ctas">
-    <a href="contact.html" class="btn btn-primary">Talk to Us</a>
-    <a href="products.html" class="btn btn-ghost">See Products</a>
+    <a href="contact.html" class="btn btn-primary">Ask Us</a>
+    <a href="shop.html" class="btn btn-ghost">Shop</a>
   </div>
 </div>
 

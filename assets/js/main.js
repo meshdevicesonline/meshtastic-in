@@ -187,3 +187,55 @@
     }
   });
 })();
+
+// ===== Nav dropdown =====
+(function () {
+  const drops = document.querySelectorAll(".has-drop");
+  if (!drops.length) return;
+
+  drops.forEach(function (d) {
+    const btn = d.querySelector(".drop-toggle");
+    if (!btn) return;
+
+    // Mark the parent active when the current page lives inside the menu
+    const here = location.pathname.split("/").pop() || "index.html";
+    const bare = here.replace(/\.html$/, "");
+    d.querySelectorAll(".drop-menu a").forEach(function (a) {
+      const href = (a.getAttribute("href") || "").split("#")[0];
+      if (href && (href === here || href.replace(/\.html$/, "") === bare)) {
+        d.classList.add("is-active");
+      }
+    });
+
+    btn.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      const open = d.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  // Desktop hover convenience, without breaking click on touch
+  if (window.matchMedia("(min-width: 981px)").matches) {
+    drops.forEach(function (d) {
+      d.addEventListener("mouseenter", function () { d.classList.add("open"); });
+      d.addEventListener("mouseleave", function () {
+        d.classList.remove("open");
+        const b = d.querySelector(".drop-toggle");
+        if (b) b.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+
+  document.addEventListener("click", function () {
+    drops.forEach(function (d) {
+      d.classList.remove("open");
+      const b = d.querySelector(".drop-toggle");
+      if (b) b.setAttribute("aria-expanded", "false");
+    });
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape") {
+      drops.forEach(function (d) { d.classList.remove("open"); });
+    }
+  });
+})();

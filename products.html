@@ -31,13 +31,21 @@
     </button>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
       <li><a href="products.html">Products</a></li>
+      <li><a href="applications.html">Use Cases</a></li>
       <li><a href="trackers.html">Trackers</a></li>
-      <li><a href="atak.html">ATAK</a></li>
-      <li><a href="defense.html">Defence</a></li>
-      <li><a href="applications.html">Applications</a></li>
-      <li><a href="projects.html">Projects</a></li>
+      <li class="has-drop">
+        <button type="button" class="drop-toggle" aria-expanded="false">Defence
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <ul class="drop-menu">
+          <li><a href="defense.html">Defence Solutions</a></li>
+          <li><a href="atak.html">ATAK &amp; Secure EUD</a></li>
+          <li><a href="atak.html#training">Operator Training</a></li>
+          <li><a href="projects.html">Deployments</a></li>
+        </ul>
+      </li>
+      <li><a href="about.html">About</a></li>
       <li><a href="shop.html" class="nav-shop">Shop</a></li>
       <li><a href="contact.html" class="nav-cta">Contact</a></li>
     </ul>
@@ -75,24 +83,10 @@
         <a href="contact.html" class="btn btn-primary">Order Bare PCB</a>
       </div>
       <div class="reveal">
-        <div style="background: linear-gradient(135deg, var(--navy-2), var(--navy)); border-radius: var(--radius); aspect-ratio: 4/3; display: grid; place-items: center; border: 1px solid var(--line); position: relative; overflow: hidden;">
-          <div style="position: absolute; inset: 0; background: radial-gradient(circle at 30% 30%, rgba(46,230,166,0.2), transparent 50%);"></div>
-          <svg width="60%" viewBox="0 0 100 80" fill="none" stroke="var(--signal)" stroke-width="1.6" stroke-linecap="round">
-            <rect x="14" y="20" width="72" height="44" rx="3"/>
-            <rect x="22" y="28" width="20" height="8" rx="1"/>
-            <rect x="22" y="40" width="34" height="3" rx="1" fill="var(--signal)" opacity=".4"/>
-            <rect x="22" y="46" width="28" height="3" rx="1" fill="var(--signal)" opacity=".4"/>
-            <rect x="22" y="52" width="22" height="3" rx="1" fill="var(--signal)" opacity=".4"/>
-            <circle cx="74" cy="34" r="6"/>
-            <circle cx="74" cy="34" r="2" fill="var(--signal)"/>
-            <line x1="74" y1="28" x2="74" y2="14"/>
-            <path d="M70 14 L74 10 L78 14"/>
-            <circle cx="62" cy="56" r="2" fill="var(--signal)"/>
-            <circle cx="68" cy="56" r="2" fill="var(--signal)"/>
-            <circle cx="74" cy="56" r="2" fill="var(--signal)"/>
-          </svg>
-        </div>
-      </div>
+        <figure class="photo-frame">
+          <img src="assets/img/bare-pcb-board.jpg" alt="Board layout of the mesh node showing GNSS receiver and antenna, processing with crypto core, key store, sub-GHz radio with power amplifier, orientation sensor, power management and an input-output header" loading="lazy" width="1247" height="1500" />
+          <figcaption>Board layout &mdash; GNSS, processing and crypto, sub-GHz radio with PA, IMU, wide-input power and an I/O header.</figcaption>
+        </figure>
     </div>
   </div>
 </section>
