@@ -1,9 +1,9 @@
 # Cloudflare Pages redirects
 
 # Friendly short URLs
+# /shop is a real page now — do not add a redirect for it
 /home              /                     301
-/shop              /products.html        301
-/store             /products.html        301
+/store             /shop.html            301
 /military          /defense.html         301
 /defence           /defense.html         301
 /armed-forces      /defense.html         301
@@ -12,6 +12,6 @@
 /case-studies      /projects.html        301
 
 # Legacy Wix paths (best-guess, adjust based on your old site)
-/shop-1            /products.html        301
+/shop-1            /shop.html            301
 /contact-1         /contact.html         301
 /about-1           /about.html           301
