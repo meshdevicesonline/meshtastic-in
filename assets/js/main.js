@@ -214,14 +214,33 @@
     });
   });
 
-  // Desktop hover convenience, without breaking click on touch
+  // Desktop hover convenience, without breaking click on touch.
+  // The close is delayed so a diagonal move from the button towards the menu
+  // does not shut it before the pointer arrives.
   if (window.matchMedia("(min-width: 981px)").matches) {
     drops.forEach(function (d) {
-      d.addEventListener("mouseenter", function () { d.classList.add("open"); });
-      d.addEventListener("mouseleave", function () {
-        d.classList.remove("open");
-        const b = d.querySelector(".drop-toggle");
-        if (b) b.setAttribute("aria-expanded", "false");
+      let closeTimer = null;
+      const btn = d.querySelector(".drop-toggle");
+
+      function open() {
+        clearTimeout(closeTimer);
+        d.classList.add("open");
+        if (btn) btn.setAttribute("aria-expanded", "true");
+      }
+      function scheduleClose() {
+        clearTimeout(closeTimer);
+        closeTimer = setTimeout(function () {
+          d.classList.remove("open");
+          if (btn) btn.setAttribute("aria-expanded", "false");
+        }, 220);
+      }
+
+      d.addEventListener("mouseenter", open);
+      d.addEventListener("mouseleave", scheduleClose);
+      // Keyboard users get the same behaviour
+      d.addEventListener("focusin", open);
+      d.addEventListener("focusout", function (ev) {
+        if (!d.contains(ev.relatedTarget)) scheduleClose();
       });
     });
   }

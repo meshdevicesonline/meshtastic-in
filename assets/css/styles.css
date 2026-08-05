@@ -1340,3 +1340,16 @@ button.btn[disabled] { opacity: 0.6; cursor: progress; transform: none; }
   }
   .has-drop.open .drop-menu { display: block; }
 }
+
+/* Dropdown hover bridge — the 8px gap between the button and the menu made the
+   pointer leave .has-drop on the way down, firing mouseleave and closing it.
+   This invisible strip keeps the pointer inside while it crosses the gap.
+   Only present while open, so it never blocks anything underneath. */
+@media (min-width: 981px) {
+  .nav-links .has-drop.open::after {
+    content: "";
+    position: absolute;
+    top: 100%; left: 0;
+    width: 100%; height: 14px;
+  }
+}
